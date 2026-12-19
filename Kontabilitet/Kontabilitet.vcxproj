@@ -139,7 +139,14 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="bilanci.cpp" />
     <ClCompile Include="Kontabilitet.cpp" />
+    <ClCompile Include="shpenzimet.cpp" />
+    <ClCompile Include="te_ardhurat.cpp" />
+    <ClCompile Include="transaksionet.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="kontabilitet.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
