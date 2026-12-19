@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Kontabilitet/Kontabilitet.vcxproj" />
+  <Project Path="Kontabilitet/Kontabilitet.vcxproj" Id="98853d09-3556-4978-81b1-acf01a3a41ce" />
 </Solution>
